@@ -1,0 +1,56 @@
+55
+CAR 1 Toyota Corolla 8000 0
+CAR 2 Honda Civic 9500 1
+CAR 3 Suzuki Alto 5000 0
+CAR 4 Toyota Fortuner 15000 1
+CAR 5 Honda City 7500 0
+CAR 6 Suzuki Cultus 4500 0
+CAR 7 Toyota Yaris 7000 1
+CAR 8 Honda BR-V 12000 0
+CAR 9 Suzuki Swift 6000 0
+CAR 10 Toyota Hilux 18000 1
+CAR 11 Honda Accord 11000 0
+CAR 12 Suzuki Wagon-R 5500 0
+CAR 13 Hyundai Tucson 13000 0
+CAR 14 KIA Sportage 14000 0
+CAR 15 Changan Alsvin 6500 1
+CAR 16 Toyota Prado 25000 0
+CAR 17 Honda Vezel 10000 0
+CAR 18 Suzuki Bolan 3500 0
+CAR 19 Hyundai Elantra 9000 1
+CAR 20 KIA Picanto 5500 0
+CAR 21 Toyota Camry 12500 0
+CAR 22 Honda Civic-RS 11500 0
+CAR 23 Changan Karvaan 4000 0
+CAR 24 MG ZS 13500 1
+CAR 25 Suzuki Mehran 3000 0
+CAR 26 KIA Sorento 17000 0
+CAR 27 Hyundai Sonata 10500 0
+CAR 28 Changan Oshan 14500 0
+CAR 29 Toyota Vitz 6500 1
+CAR 30 Honda HR-V 11000 0
+CAR 31 Suzuki Jimny 9000 0
+CAR 32 KIA Stinger 20000 0
+CAR 33 Hyundai Ioniq 16000 0
+CAR 34 Toyota Rush 13000 1
+CAR 35 Honda BRZ 15000 0
+CAR 36 Suzuki Ciaz 7500 0
+CAR 37 Changan CS35 10000 0
+CAR 38 MG HS 16000 0
+CAR 39 Toyota Avanza 8500 0
+CAR 40 Honda WRV 9000 1
+PREMIUM 41 BMW X5 35000 0 GPS_Sunroof_Leather 15000
+PREMIUM 42 Mercedes C-Class 40000 1 GPS_Heated-Seats_Sunroof 18000
+PREMIUM 43 Audi A6 38000 0 GPS_Sunroof_360-Camera 17000
+PREMIUM 44 Porsche Cayenne 55000 0 GPS_Sunroof_Massage-Seats 25000
+PREMIUM 45 BMW 7-Series 50000 1 GPS_Sunroof_Night-Vision 22000
+PREMIUM 46 Mercedes S-Class 60000 0 GPS_Sunroof_Massage_Heated-Seats 28000
+PREMIUM 47 Audi Q7 45000 0 GPS_Sunroof_Leather_360-Camera 20000
+PREMIUM 48 Land-Rover Defender 48000 1 GPS_Sunroof_Off-Road-Package 21000
+PREMIUM 49 Lexus LX570 52000 0 GPS_Sunroof_Heated-Seats_JBL-Sound 24000
+PREMIUM 50 Rolls-Royce Ghost 120000 0 GPS_Sunroof_Massage_Champagne-Cooler 80000
+PREMIUM 51 Ferrari Roma 150000 0 GPS_Sport-Mode_Carbon-Fiber 100000
+PREMIUM 52 Lamborghini Urus 140000 0 GPS_Sport-Mode_Alcantara-Interior 95000
+PREMIUM 53 Bentley Continental 130000 1 GPS_Sunroof_Massage_Heated-Seats 90000
+PREMIUM 54 Maserati Ghibli 75000 0 GPS_Sunroof_Leather_Harman-Kardon 40000
+PREMIUM 55 Jaguar F-Pace 65000 0 GPS_Sunroof_Meridian-Sound_360-Camera 35000

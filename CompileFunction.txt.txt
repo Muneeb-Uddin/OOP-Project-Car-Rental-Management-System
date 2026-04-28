@@ -1,0 +1,13 @@
+For Compiling and getting .exe file
+
+g++ main.cpp Car.cpp PremiumCar.cpp Customer.cpp Rental.cpp RentalSystem.cpp -o CarRental
+
+
+For Running .exe file
+
+CarRental.exe
+
+
+For Compiling and running program
+
+g++ main.cpp Car.cpp PremiumCar.cpp Customer.cpp Rental.cpp RentalSystem.cpp -o CarRental && CarRental.exe
